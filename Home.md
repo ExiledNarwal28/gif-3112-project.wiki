@@ -1,0 +1,1 @@
+Bienvenue sur notre wiki. Nous y afficheront les consignes pour notre projet de session.
