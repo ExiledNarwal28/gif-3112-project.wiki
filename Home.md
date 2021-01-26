@@ -8,7 +8,7 @@ ugram est le dépôt contenant toutes les ressources nécessaires à la réalisa
 
 Il est bien important de lire les pages suivantes:
 
-* [Énoncé](https://github.com/GLO3112/ugram/blob/master/Enonce.md)
+* [Énoncé](Énoncé)
 * [Remises](https://github.com/GLO3112/ugram/blob/master/Remises.md)
 * [Grille de correction](https://docs.google.com/spreadsheets/d/1C52Qwlf5l4wu_2_SGlAbJ6PKlXMl4jJfihJuSchRRSM/edit?usp=sharing)
 
