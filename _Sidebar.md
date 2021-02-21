@@ -4,3 +4,6 @@
 - [Description générale](Description-générale)
 - [Énoncé](Énoncé)
 - [Remises](Remises)
+
+[Annexe](Annexe)
+- [Architecture du logiciel](Architecture-du-logiciel)
