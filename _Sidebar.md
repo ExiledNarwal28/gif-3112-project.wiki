@@ -1,5 +1,6 @@
 [Accueil](Home)
 
-[Énoncé](Énoncé)
-
-[Remises](Remises)
+[Instructions](Instructions)
+- [Description générale](Description-générale)
+- [Énoncé](Énoncé)
+- [Remises](Remises)
