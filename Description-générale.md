@@ -1,5 +1,3 @@
-Bienvenue sur notre wiki. Nous y afficheront les consignes pour notre projet de session.
-
 **Copié du [repo des profs](https://github.com/GLO3112/ugram/blob/master/README.md)**
 
 # ugram
