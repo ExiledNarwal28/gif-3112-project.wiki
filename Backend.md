@@ -14,7 +14,15 @@ Une instance de taille `t2.micro` est suffisante pour le backend. Cette taille d
 
 ## Variables d'environnement
 
-TODO
+Le backend a besoin de variables d'environnement 
+
+### Base de données
+
+### OAuth
+
+### S3 (images)
+
+Les variables d'environnements nécessaires au bucket S3 des images seront décrites ici
 
 ## Journaux (logs)
 
@@ -26,4 +34,8 @@ TODO
 
 ## GitHub Actions
 
+### Workflow
+
 TODO
+
+### 
