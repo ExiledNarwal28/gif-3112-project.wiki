@@ -1,0 +1,1 @@
+Le déploiement du Frontend n'est pas encore configuré pour les environnements de staging et de production. Un guide sera créé à ce moment.
