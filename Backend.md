@@ -14,15 +14,27 @@ Une instance de taille `t2.micro` est suffisante pour le backend. Cette taille d
 
 ## Variables d'environnement
 
-Le backend a besoin de variables d'environnement 
+Le backend a besoin de variables d'environnement afin de communiquer aux autres services utilisés.
+
+Les variables d'environnements sont accessibles lorsqu'un environnement (comme `ugram-backend-staging`) est sélectionné dans Elastic Beanstalk. Par la suite, il faut se rendre à "Configuration" puis à "Logiciel". Les variables d'environnement sont listées à la fin de cette page.
 
 ### Base de données
 
+Afin de communiquer aux base de données de staging et de production, il faut définir les valeurs suivantes : 
+
+- `MONGO_URL`
+- `MONGO_USERNAME`
+- `MONGO_PASSWORD`
+
+Rendez vous sur le [guide de déploiement de la base de données](Base-de-données) afin d'en apprendre plus sur MongoDB Atlas.
+
 ### OAuth
+
+Les variables d'environnements nécessaires au OAuth seront décrites ici lorsque OAuth sera configuré.
 
 ### S3 (images)
 
-Les variables d'environnements nécessaires au bucket S3 des images seront décrites ici
+Les variables d'environnements nécessaires au bucket S3 des images seront décrites ici lorsque S3 sera configuré.
 
 ## Journaux (logs)
 
