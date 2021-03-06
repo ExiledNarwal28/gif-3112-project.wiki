@@ -19,4 +19,8 @@ Afin de faire le pont vers une application, il faut enregistrer deux alias vers 
 
 ## GoDaddy
 
-TODO
+Comme Fabien a personnellement acheté `ugram.ca` (pour le lol), c'est lui qui doit configurer le DNS. Afin de faire cela, il suffit de se connecter à GoDaddy, sélectionner le nom de domaine et aller dans "Manage DNS". De là, on peut configurer un Nameserver pour chaque domaine et sous-domaine voulu.
+
+Pour utiliser les nameservers de Route 53, il faut faire une entrée NS pour chaque domaine et sous-domaine vers le nameserver principal fournit par Route 53 pour l'application désirée.
+
+[![DNS sur GoDaddy](https://i.imgur.com/9S09zhj.png)](https://i.imgur.com/9S09zhj.png)
