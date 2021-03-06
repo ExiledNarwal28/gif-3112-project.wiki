@@ -7,6 +7,7 @@
 
 [Déploiement](Déploiement)
 - [Accès](Accès)
+- [Base de données](Base-de-données)
 
 [Annexe](Annexe)
 - [Architecture du logiciel](Architecture-du-logiciel)
