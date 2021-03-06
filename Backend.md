@@ -44,11 +44,13 @@ Les événements occurants dans l'instance du backend sont répertoriés dans de
 
 Comme l'application du backend est déployée dans un conteneur Docker, il est nécessaire de configurer des fichiers de construction d'environnement spécifiques. Le fichier utilisé localement est [`Dockerfile.local`](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/blob/develop/backend/Dockerfile.local). C'est celui-là qui est utilisé lorsqu'on roule l'application à l'aide de `docker-compose`. Pour ce qui est des environnements de staging et de production, le fichier est simplement nommé [`Dockerfile`](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/blob/develop/backend/Dockerfile).
 
-## GitHub Actions
+## Déploiement continu
 
 ### Workflow
 
-TODO
+L'application de backend est déployée automatiquement après un CI valide sur les branches déployée. L'environnement de staging est déployé quand on push sur `develop` et celui de production quand on push sur `main`.
+
+Voici le [workflow de CD de staging](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/blob/develop/.github/workflows/backend-cd-staging.yml).
 
 ### Clés secrètes sur GitHub
 
