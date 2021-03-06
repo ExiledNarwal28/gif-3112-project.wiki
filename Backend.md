@@ -54,4 +54,17 @@ Voici le [workflow de CD de staging](https://github.com/GLO3112-classrooms/ugram
 
 ### Clés secrètes sur GitHub
 
-TODO
+Afin de déployé sur Elastic Beanstalk, il est nécessaire d'utiliser une clé publique et une clé privée pour un compte IAM d'AWS. Il existe un compte IAM nommé "Staging" sur le compte AWS de staging et un compte IAM nommé "Production" sur le compte AWS de production.
+
+Les valeurs des clés secrètes sont stockée sur le dépôt GitHub, dans "Settings", puis dans "Secrets".
+
+Pour un déploiement de l'environnement de staging, les deux clés secrètes suivantes sont nécessaires : 
+
+- `AWS_STAGING_ACCESS_KEY`
+- `AWS_STAGING_SECRET_KEY`
+
+
+Pour un déploiement de l'environnement de production, les deux clés secrètes suivantes sont nécessaires : 
+
+- `AWS_PRODUCTION_ACCESS_KEY`
+- `AWS_PRODUCTION_SECRET_KEY`
