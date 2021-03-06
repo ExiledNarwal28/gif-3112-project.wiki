@@ -13,7 +13,9 @@ Le service Route 53 d'AWS permet de faire le pont entre une instance EC2 (backen
 
 [![Route 53](https://i.imgur.com/Pn8Vioz.png)](https://i.imgur.com/Pn8Vioz.png)
 
-TODO
+Afin de faire le pont vers une application, il faut enregistrer deux alias vers l'application. Le premier est le nom de domaine (ou sous-domaine) désiré et le deuxième est semblable, mais avec `www.` comme préfixe. Ceci permet de pointer le nom de domaine (ou sous-domaine) vers l'application, avec ou sans `www.`.
+
+[![Alias sur Route 53](https://i.imgur.com/MkNWNCM.png)](https://i.imgur.com/MkNWNCM.png)
 
 ## GoDaddy
 
