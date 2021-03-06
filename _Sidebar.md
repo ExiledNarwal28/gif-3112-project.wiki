@@ -8,6 +8,9 @@
 [Déploiement](Déploiement)
 - [Accès](Accès)
 - [Base de données](Base-de-données)
+- [Backend](Backend)
+- [Frontend](Frontend)
+- [Nom de domaine](Nom-de-domaine)
 
 [Annexe](Annexe)
 - [Architecture du logiciel](Architecture-du-logiciel)
