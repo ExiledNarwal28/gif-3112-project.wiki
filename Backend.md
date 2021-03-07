@@ -1,6 +1,29 @@
 ## S3 (images)
 
-Le bucket S3 pour les images n'est pas encore configuré pour les environnements staging et production. Un guide sera mis en place à ce moment.
+Pour héberger nos images, nous utilisons le service S3 d'AWS. Les buckets se nomment `ugram-images-staging` et `ugram-images-production`, respectivement pour les environnements de staging et de production.
+
+[![Buckets S3](https://i.imgur.com/3cLJYD3.png)](https://i.imgur.com/3cLJYD3.png)
+
+Afin de permettre l'accès aux images hébergées, il faut rendre le bucket publique. De plus, il faut autoriser les requêtes `GET` vers le contenu du bucket. Cette configuration est accessible en sélectionnant un bucket puis en allant dans "Autorisations".
+
+[![Autorisations de bucket S3](https://i.imgur.com/cKrYBlp.png)](https://i.imgur.com/cKrYBlp.png)
+
+Voici le contenu de la stratégie de compartiment pour le bucket d'images de staging : 
+
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "PublicReadGetObject",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::ugram-images-staging/*"
+        }
+    ]
+}
+```
 
 ## Elastic Beanstalk
 
@@ -34,7 +57,15 @@ Les variables d'environnements nécessaires au OAuth seront décrites ici lorsqu
 
 ### S3 (images)
 
-Les variables d'environnements nécessaires au bucket S3 des images seront décrites ici lorsque S3 sera configuré.
+Afin de communiquer aux buckets S3 d'images de staging et de production, il faut définir les valeurs suivantes :
+
+- `AWS_ACCESS_KEY`
+- `AWS_SECRET_KEY`
+- `AWS_REGION`: `ca-central-1`
+- `AWS_IMAGE_BUCKET`: `ugram-images-staging` ou `ugram-images-production`
+- `AWS_IMAGE_BASE_URL`: l'URL vers la base du bucket d'image, afin d'enregistrer l'URL vers l'image dans la base de données
+
+Notez que l'environnement local utilise le bucket S3 d'images de staging. Il faut donc aussi définir ces variables dans `backend/.env` pour utiliser l'application localement.
 
 ## Journaux (logs)
 
