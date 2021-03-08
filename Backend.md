@@ -51,16 +51,6 @@ Afin de communiquer aux base de données de staging et de production, il faut d�
 
 Rendez vous sur le [guide de déploiement de la base de données](Base-de-données) afin d'en apprendre plus sur MongoDB Atlas.
 
-### OAuth
-
-Afin d'utilisé l'authentification (OAuth avec Google), il faut définir les valeurs suivantes : 
-
-- `GOOGLE_CLIENT_ID`
-- `GOOGLE_CLIENT_SECRET`
-- `COOKIE_KEY`
-- `FE_BASE_PATH`: Utilisé pour la redirection
-- `BE_BASE_PATH`: Utilisé pour la redirection
-
 ### S3 (images)
 
 Afin de communiquer aux buckets S3 d'images de staging et de production, il faut définir les valeurs suivantes :
@@ -72,6 +62,16 @@ Afin de communiquer aux buckets S3 d'images de staging et de production, il faut
 - `AWS_IMAGE_BASE_URL`: l'URL vers la base du bucket d'image, afin d'enregistrer l'URL vers l'image dans la base de données
 
 Notez que l'environnement local utilise le bucket S3 d'images de staging. Il faut donc aussi définir ces variables dans `backend/.env` pour utiliser l'application localement.
+
+### OAuth
+
+Afin d'utilisé l'authentification (OAuth avec Google), il faut définir les valeurs suivantes : 
+
+- `GOOGLE_CLIENT_ID`
+- `GOOGLE_CLIENT_SECRET`
+- `COOKIE_KEY`
+- `FE_BASE_PATH`: Utilisé pour la redirection
+- `BE_BASE_PATH`: Utilisé pour la redirection
 
 ## Journaux (logs)
 
