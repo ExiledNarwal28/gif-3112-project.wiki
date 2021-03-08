@@ -25,6 +25,21 @@ Voici le contenu de la stratégie de compartiment pour le bucket d'images de sta
 }
 ```
 
+## Comptes IAM
+
+Afin de permettre le déploiement sur Elastic Beanstalk et l'accès aux buckets S3, il faut configurer des groupes et des utilisateurs IAM. Pour se faire, il faut se rendre dans le service IAM d'AWS et créer un groupe ("Staging" et "Production", respectivement aux environnements) ainsi : 
+
+[![Groupes IAM](https://i.imgur.com/xunI0Bl.png)](https://i.imgur.com/xunI0Bl.png)
+
+Les groupes doivent avoir les permissions suivantes : 
+
+- `AmazonS3FullAccess`
+- `AdministratorAccess-AWSElasticBeanstalk`
+
+Ensuite, il faut créer un utilisateur IAM et le mettre dans ce groupe. Nous aurons besoin de sa clé d'accès AWS et de sa clé secrète dans le backend (pour le bucket S3 d'images) et sur GitHub (pour le déploiement). Les utilisateurs sont nommés comme les groupes, donc "Staging" et "Production".
+
+[![Utilisateurs IAM](https://i.imgur.com/fsn8XLL.png)](https://i.imgur.com/fsn8XLL.png)
+
 ## Elastic Beanstalk
 
 L'application du backend est déployé dans son conteneur Docker avec Elastic Beanstalk sur AWS. L'application a `ugram-backend` comme nom. Les environnements sont `ugram-backend-staging` et `ugram-backend-production`.
