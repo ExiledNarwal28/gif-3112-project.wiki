@@ -45,7 +45,7 @@ Les variables d'environnements sont accessibles lorsqu'un environnement (comme `
 
 Afin de communiquer aux base de données de staging et de production, il faut définir les valeurs suivantes : 
 
-- `MONGO_URL`
+- `MONGO_URL`: `mongodb+srv://staging.libn0.mongodb.net/database?retryWrites=true&w=majority` (staging)
 - `MONGO_USERNAME`
 - `MONGO_PASSWORD`
 
