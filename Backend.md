@@ -12,7 +12,7 @@ Voici le contenu de la stratégie de compartiment pour le bucket d'images de sta
 
 ```
 {
-    "Version": "2012-10-17",
+    "Version": "2021-03-07",
     "Statement": [
         {
             "Sid": "PublicReadGetObject",
