@@ -53,7 +53,13 @@ Rendez vous sur le [guide de déploiement de la base de données](Base-de-donné
 
 ### OAuth
 
-Les variables d'environnements nécessaires au OAuth seront décrites ici lorsque OAuth sera configuré.
+Afin d'utilisé l'authentification (OAuth avec Google), il faut définir les valeurs suivantes : 
+
+- `GOOGLE_CLIENT_ID`
+- `GOOGLE_CLIENT_SECRET`
+- `COOKIE_KEY`
+- `FE_BASE_PATH`: Utilisé pour la redirection
+- `BE_BASE_PATH`: Utilisé pour la redirection
 
 ### S3 (images)
 
