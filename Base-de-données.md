@@ -10,8 +10,4 @@ Le nom de la base de données est `ugram-database`. Chaque compte MongoDB Atlas 
 
 [![Cluster MongoDB Atlas](https://i.imgur.com/7tpSApf.png)](https://i.imgur.com/7tpSApf.png)
 
-Afin d'accèder à la base de donnée depuis le backend, trois variables d'environnements sont nécessaires : 
-
-- `MONGO_URL` : `mongodb+srv://staging.libn0.mongodb.net/database?retryWrites=true&w=majority` (staging)
-- `MONGO_USERNAME` : Donné si demandé
-- `MONGO_PASSWORD` : Donné si demandé
+Afin d'accèder à la base de donnée depuis le backend, il faut définir des variables d'environnements. Elles sont documentées dans le [guide de déploiement du backend](Déploiement).
