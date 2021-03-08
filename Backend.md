@@ -25,7 +25,7 @@ Voici le contenu de la stratégie de compartiment pour le bucket d'images de sta
 }
 ```
 
-## Comptes IAM
+## Groupes et utilisateurs IAM
 
 Afin de permettre le déploiement sur Elastic Beanstalk et l'accès aux buckets S3, il faut configurer des groupes et des utilisateurs IAM. Pour se faire, il faut se rendre dans le service IAM d'AWS et créer un groupe ("Staging" et "Production", respectivement aux environnements) ainsi : 
 
