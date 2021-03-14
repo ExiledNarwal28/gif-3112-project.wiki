@@ -1,3 +1,5 @@
+**Présentement, nous n'utilisons pas les domaines achetés sur GoDaddy. C'est quelque chose qui est prévu éventuellement, mais qui a été repoussé pour la simplicité.**
+
 ## Sous-domaines
 
 Le domaine `ugram.ca` a été acheté pour 1 an par Fabien. La structure de sous-domaines suivantes sera utilisé pour l'application : 
