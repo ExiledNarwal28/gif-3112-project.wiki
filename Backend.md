@@ -115,7 +115,6 @@ Pour un déploiement de l'environnement de staging, les deux clés secrètes sui
 - `AWS_STAGING_ACCESS_KEY`
 - `AWS_STAGING_SECRET_KEY`
 
-
 Pour un déploiement de l'environnement de production, les deux clés secrètes suivantes sont nécessaires : 
 
 - `AWS_PRODUCTION_ACCESS_KEY`
