@@ -56,6 +56,12 @@ Le backend a besoin de variables d'environnement afin de communiquer aux autres 
 
 Les variables d'environnements sont accessibles lorsqu'un environnement (comme `ugram-backend-staging`) est sélectionné dans Elastic Beanstalk. Par la suite, il faut se rendre à "Configuration" puis à "Logiciel". Les variables d'environnement sont listées à la fin de cette page.
 
+### Cloudwatch
+
+Pour écrire les logs dans CloudWatch, il faut définir le nom de l'application : 
+
+- `APP_NAME` : `ugram-backend-staging` ou `ugram-backend-production`
+
 ### Base de données
 
 Afin de communiquer aux base de données de staging et de production, il faut définir les valeurs suivantes : 
