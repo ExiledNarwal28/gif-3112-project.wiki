@@ -60,7 +60,7 @@ Les variables d'environnements sont accessibles lorsqu'un environnement (comme `
 
 Pour écrire les logs dans CloudWatch, il faut définir le nom de l'application : 
 
-- `APP_NAME` : `ugram-backend-staging` ou `ugram-backend-production`
+- `APP_NAME`: `ugram-backend-staging` ou `ugram-backend-production`
 
 ### Base de données
 
