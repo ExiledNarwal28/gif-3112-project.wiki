@@ -10,4 +10,8 @@ Le nom de la base de données est `ugram-database`. Chaque compte MongoDB Atlas 
 
 [![Cluster MongoDB Atlas](https://i.imgur.com/7tpSApf.png)](https://i.imgur.com/7tpSApf.png)
 
+Comme notre backend ne crée les schémas qu'à la création d'un item d'une collection, une requête vers un schéma non existant résultera en erreur. Afin de contrer ceci, il faut enregistrer d'avance les noms des schémas dans MongoDB Atlas.
+
+[![Schémas MongoDB Atlas](https://i.imgur.com/vRFrbcT.png)](https://i.imgur.com/vRFrbcT.png)
+
 Afin d'accèder à la base de donnée depuis le backend, il faut définir des variables d'environnements. Elles sont documentées dans le [guide de déploiement du backend](Backend).
