@@ -6,4 +6,4 @@ Voici des diagrammes représentant l'architecture générale de notre logiciel, 
 
 ## Staging et production
 
-[![Architecture générale de staging/production](https://i.imgur.com/GY3uyNy.png)](https://i.imgur.com/GY3uyNy.png)
+[![Architecture générale de staging/production](https://i.imgur.com/tLoAPNP.png)](https://i.imgur.com/tLoAPNP.png)
