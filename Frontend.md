@@ -38,6 +38,24 @@ Ensuite, il faut activer l'hébergement du site web statique. Pour se faire, il 
 
 Un fois que c'est fait, le site web sera accessible avec le URL donné.
 
+## Variables d'environnement
+
+Comme le frontend est déployé en tant que fichiers statiques, il n'est pas possible d'utiliser des variables d'environnements. Par contre, on peut utiliser [`env-cmd`](https://www.npmjs.com/package/env-cmd) pour importer les variables d'environnements définies dans un fichier dans le build de l'application. Ceci permet d'utiliser différentes valeurs en fonction de l'environnement. Il suffit donc de définir des commandes de build différentes pour chaque environnement (`yarn build`, `yarn build:staging` et `yarn build:production`).
+
+Dans le dossier `frontend` se trouve trois fichiers définissant des variables d'environnement : 
+
+- `.env.local` : Utilisé localement avec `docker-compose`
+- `.env.staging` : Utilisé par l'environnement de staging
+- `.env.production` : Utilisé par l'environnement de production
+
+Les variables d'environnements définies dans ces fichiers sont les suivantes : 
+
+- `REACT_APP_NAME`: Nom de l'application, qui permet de clarifier les logs sur Sentry
+- `REACT_APP_BACKEND_URL`: Lien vers le backend
+- `REACT_APP_SENTRY_DSN`: URL pour envoyer des logs à Sentry
+
+Toutes ces variables sont disponibles au public. Il est important de ne jamais définir de variables d'environnement contenant des données sensibles dans le frontend, puisqu'elles seront toujours affichées en clair.
+
 ## Déploiement continu
 
 ### Workflow
