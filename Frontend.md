@@ -38,6 +38,8 @@ Ensuite, il faut activer l'hébergement du site web statique. Pour se faire, il 
 
 [![Hébergement de site web statique](https://i.imgur.com/9srpAo2.png)](https://i.imgur.com/9srpAo2.png)
 
+De plus, il faut entrer `index.html` dans la section `Document d'erreur`.
+
 Un fois que c'est fait, le site web sera accessible avec le URL donné.
 
 ## Variables d'environnement
