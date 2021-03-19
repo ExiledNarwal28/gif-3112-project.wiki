@@ -4,9 +4,11 @@ Afin de déployer sur S3, il faut enregistrer un groupe et un utilisateur IAM qu
 
 ## S3
 
-Pour héberger les sites statiques, nous utilisons le service S3 d'AWS. Les buckets se nomment `ugram-staging` et `ugram-production`, respectivement pour les environnements de staging et de production.
+Pour héberger les sites statiques, nous utilisons le service S3 d'AWS. Les buckets se nomment `staging.ugram.ca` et `ugram.ca`, respectivement pour les environnements de staging et de production.
 
 [![Buckets S3](https://i.imgur.com/ajiIjEH.png)](https://i.imgur.com/ajiIjEH.png)
+
+(les noms de buckets ne sont pas à jour sur l'image)
 
 Afin de permettre l'accès aux site statiques, il faut rendre le bucket publique. De plus, il faut autoriser les requêtes `GET` vers le contenu du bucket. Cette configuration est accessible en sélectionnant un bucket puis en allant dans "Autorisations".
 
