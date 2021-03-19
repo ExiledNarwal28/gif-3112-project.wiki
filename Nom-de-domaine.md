@@ -13,11 +13,9 @@ Le domaine `ugram.ca` a été acheté pour 1 an par Fabien. La structure de sous
 
 Le service Route 53 d'AWS permet de faire le pont entre une instance EC2 (backend) ou un site statique sur S3 (frontend) vers un domaine donné.
 
-[![Route 53](https://i.imgur.com/Pn8Vioz.png)](https://i.imgur.com/Pn8Vioz.png)
+Pour ce faire, il faut créer une zone hébergée contenant deux enregistrements de Type A : un pour le frontend (pointant vers S3) et un pour le backend (pointant vers l'environnement sur Elastic Beanstalk). Il est nécessaire que le bucket S3 s'appelle exactement de la même manière que l'enregistrement du frontend (`ugram.ca` dans notre cas). De plus, pour que Google OAuth2 fonctionne, il est nécessaire que le frontend et le backend partagent le même domaine.
 
-Afin de faire le pont vers une application, il faut enregistrer deux alias vers l'application. Le premier est le nom de domaine (ou sous-domaine) désiré et le deuxième est semblable, mais avec `www.` comme préfixe. Ceci permet de pointer le nom de domaine (ou sous-domaine) vers l'application, avec ou sans `www.`.
-
-[![Alias sur Route 53](https://i.imgur.com/MkNWNCM.png)](https://i.imgur.com/MkNWNCM.png)
+![image](https://user-images.githubusercontent.com/6496188/111822426-291d1b00-88ba-11eb-943c-67d699a162fa.png)
 
 ## GoDaddy
 
