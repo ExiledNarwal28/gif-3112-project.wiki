@@ -50,6 +50,8 @@ Une instance de taille `t2.micro` est suffisante pour le backend. Cette taille d
 
 [![Environnement sur Elastic Beanstalk](https://i.imgur.com/vAjxIro.png)](https://i.imgur.com/vAjxIro.png)
 
+(C'est le vieux conteneur Docker sur l'image, mais le principe est le même)
+
 ## Variables d'environnement
 
 Le backend a besoin de variables d'environnement afin de communiquer aux autres services utilisés.
