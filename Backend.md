@@ -42,7 +42,7 @@ Ensuite, il faut créer un utilisateur IAM et le mettre dans ce groupe. Nous aur
 
 ## Elastic Beanstalk
 
-L'application du backend est déployé dans son conteneur Docker avec Elastic Beanstalk sur AWS. L'application a `ugram-backend` comme nom. Les environnements sont `ugram-backend-staging` et `ugram-backend-production`.
+L'application du backend est déployé dans Elastic Beanstalk sur AWS avec NodeJS. L'application a `ugram-backend` comme nom. Les environnements sont `ugram-backend-staging-2` et `ugram-backend-production-2` (les environnements sans `-2` sont de vieilles versions non-fonctionnelles du backend).
 
 Une instance de taille `t2.micro` est suffisante pour le backend. Cette taille d'instance est gratuite sur AWS. Les instances peuvent être gérée dans le service EC2 d'AWS.
 
@@ -56,11 +56,17 @@ Le backend a besoin de variables d'environnement afin de communiquer aux autres 
 
 Les variables d'environnements sont accessibles lorsqu'un environnement (comme `ugram-backend-staging`) est sélectionné dans Elastic Beanstalk. Par la suite, il faut se rendre à "Configuration" puis à "Logiciel". Les variables d'environnement sont listées à la fin de cette page.
 
+### Environnement
+
+Il est important de définir staging et production comme des environnements de production dans NodeJS. Pour ce faire, il faut la variable suivante : 
+
+- `NODE_ENV`: `production`
+
 ### Cloudwatch
 
 Pour écrire les logs dans CloudWatch, il faut définir le nom de l'application : 
 
-- `APP_NAME`: `ugram-backend-staging` ou `ugram-backend-production`
+- `APP_NAME`: `ugram-backend-staging-2` ou `ugram-backend-production-2`
 
 ### Base de données
 
@@ -97,10 +103,6 @@ Afin d'utilisé l'authentification (OAuth avec Google), il faut définir les val
 ## Journaux (logs)
 
 Les événements occurants dans l'instance du backend sont répertoriés dans des logs, accessible dans le menu de côté d'Elastic Beanstalk, lorsqu'un environnement est sélectionné. Il est possible de demander les 100 dernières lignes ou l'intégralité des journaux.
-
-## Dockerfile
-
-Comme l'application du backend est déployée dans un conteneur Docker, il est nécessaire de configurer des fichiers de construction d'environnement spécifiques. Le fichier utilisé localement est [`Dockerfile.local`](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/blob/develop/backend/Dockerfile.local). C'est celui-là qui est utilisé lorsqu'on roule l'application à l'aide de `docker-compose`. Pour ce qui est des environnements de staging et de production, le fichier est simplement nommé [`Dockerfile`](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/blob/develop/backend/Dockerfile).
 
 ## Déploiement continu
 
