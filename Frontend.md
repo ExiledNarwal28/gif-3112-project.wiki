@@ -26,8 +26,8 @@ Voici le contenu de la stratégie de compartiment pour le bucket du frontend de 
             "Principal": "*",
             "Action": "s3:GetObject",
             "Resource": [
-                "arn:aws:s3:::ugram-staging",
-                "arn:aws:s3:::ugram-staging/*"
+                "arn:aws:s3:::staging.ugram.ca",
+                "arn:aws:s3:::staging.ugram.ca/*"
             ]
         }
     ]
