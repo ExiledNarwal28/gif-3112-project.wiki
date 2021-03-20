@@ -1,3 +1,13 @@
+## Sentry
+
+Afin d'envoyer des logs à [Sentry](https://sentry.io), il faut préparer l'application sur Sentry et ajouter le domaine aux domaines acceptés.
+
+En créant l'application sur Sentry, un lien DSN sera fournit. Celui-ci doit être placé dans les variables d'environnement avec le nom `REACT_APP_SENTRY_DSN`.
+
+Pour trouver la configuration des domaines acceptés, il faut aller dans "General Settings" et rechercher "Allowed domains".
+
+[![Domaines acceptés sur Sentry](https://i.imgur.com/NTYhiNw.png)](https://i.imgur.com/NTYhiNw.png)
+
 ## Groupes et utilisateurs IAM
 
 Afin de déployer sur S3, il faut enregistrer un groupe et un utilisateur IAM qui peut déployer sur un compartiment. Cette partie du guide se retrouve dans le [guide de déploiement du backend](Backend).
