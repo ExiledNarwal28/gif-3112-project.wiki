@@ -4,7 +4,7 @@ Afin d'envoyer des logs à [Sentry](https://sentry.io), il faut préparer l'appl
 
 En créant l'application sur Sentry, un lien DSN sera fournit. Celui-ci doit être placé dans les variables d'environnement avec le nom `REACT_APP_SENTRY_DSN`.
 
-Pour trouver la configuration des domaines acceptés, il faut aller dans "General Settings" et rechercher "Allowed domains".
+Pour trouver la configuration des domaines acceptés, il faut aller dans "General Settings" et rechercher "Allowed domains". Pour production, il s'agit de "ugram.ca". Pour staging, il s'agit de "staging.ugram.ca".
 
 [![Domaines acceptés sur Sentry](https://i.imgur.com/NTYhiNw.png)](https://i.imgur.com/NTYhiNw.png)
 
@@ -44,13 +44,48 @@ Voici le contenu de la stratégie de compartiment pour le bucket du frontend de 
 }
 ```
 
+Aussi, il faut accepter des requêtes CORS des domaines ne se retrouvant pas sur "ugram.ca". Ces domaines sont "https://fonts.googleapis.com" et "https://sentry.io".
+
+[![Configuration de CORS de bucket S3](https://i.imgur.com/oBwJ7XJ.png)](https://i.imgur.com/oBwJ7XJ.png)
+
+Voici le contenu du partage des ressources entre origines (CORS) pour le bucket du frontend de staging : 
+
+```
+[
+    {
+        "AllowedHeaders": [
+            "*"
+        ],
+        "AllowedMethods": [
+            "GET"
+        ],
+        "AllowedOrigins": [
+            "https://fonts.googleapis.com"
+        ],
+        "ExposeHeaders": []
+    },
+    {
+        "AllowedHeaders": [
+            "*"
+        ],
+        "AllowedMethods": [
+            "POST"
+        ],
+        "AllowedOrigins": [
+            "https://sentry.io"
+        ],
+        "ExposeHeaders": []
+    }
+]
+```
+
 Ensuite, il faut activer l'hébergement du site web statique. Pour se faire, il faut sélectionner le bucket et aller dans "Propriétés". Tout en bas se trouve la section "Hébergement de site Web statique". Voici la configuration à y mettre : 
 
 [![Hébergement de site web statique](https://i.imgur.com/9srpAo2.png)](https://i.imgur.com/9srpAo2.png)
 
 De plus, il faut entrer `index.html` dans la section `Document d'erreur`.
 
-Un fois que c'est fait, le site web sera accessible avec le URL donné.
+Une fois que c'est fait, le site web sera accessible avec le URL donné.
 
 ## Variables d'environnement
 
