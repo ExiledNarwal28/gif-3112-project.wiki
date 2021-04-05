@@ -80,12 +80,6 @@ Afin de communiquer aux base de données de staging et de production, il faut d�
 
 Rendez vous sur le [guide de déploiement de la base de données](Base-de-données) afin d'en apprendre plus sur MongoDB Atlas.
 
-De plus, afin de rouler les migrations, il faut définir la valeur suivante : 
-
-- `MIGRATE_dbConnectionUri`
-
-Le [guide de migrations standards](Migrations-standards) explique la définition et l'utilisation de cette valeur.
-
 ### S3 (images)
 
 Afin de communiquer aux buckets S3 d'images de staging et de production, il faut définir les valeurs suivantes :
