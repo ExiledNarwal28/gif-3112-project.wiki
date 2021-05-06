@@ -2,7 +2,7 @@ Les migrations de données autogénérées sont des migrations tout à fait vali
 
 Tout ce qui se retrouve dans le [guide des migrations standards](Migrations-standards) est applicable ici.
 
-La différence se trouve dans le fait que c'est migrations se trouvent dans [`backend/src/migrations_feed`](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/tree/develop/backend/src/migrations_feed) plutôt que le dossier standard.
+La différence se trouve dans le fait que c'est migrations se trouvent dans [`backend/src/migrations_feed` (lien supprimé)]() plutôt que le dossier standard.
 
 Plutôt que `yarn migrate`, un script nommé `yarn migrate:feed` permet d'utiliser ces migrations. La seule différence avec le script standard est la location des migrations.
 

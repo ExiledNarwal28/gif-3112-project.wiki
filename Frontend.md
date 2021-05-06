@@ -4,7 +4,7 @@ Afin d'envoyer des logs à [Sentry](https://sentry.io), il faut préparer l'appl
 
 En créant l'application sur Sentry, un lien DSN sera fournit. Celui-ci doit être placé dans les variables d'environnement avec le nom `REACT_APP_SENTRY_DSN`.
 
-Pour trouver la configuration des domaines acceptés, il faut aller dans "General Settings" et rechercher "Allowed domains". Pour production, il s'agit de "ugram.ca". Pour staging, il s'agit de "staging.ugram.ca".
+Pour trouver la configuration des domaines acceptés, il faut aller dans "General Settings" et rechercher "Allowed domains". Pour production, il s'agit de `project.ca` (nom original supprimé). Pour staging, il s'agit de `staging.project.ca`.
 
 [![Domaines acceptés sur Sentry](https://i.imgur.com/NTYhiNw.png)](https://i.imgur.com/NTYhiNw.png)
 
@@ -14,7 +14,7 @@ Afin de déployer sur S3, il faut enregistrer un groupe et un utilisateur IAM qu
 
 ## S3
 
-Pour héberger les sites statiques, nous utilisons le service S3 d'AWS. Les buckets se nomment `staging.ugram.ca` et `ugram.ca`, respectivement pour les environnements de staging et de production.
+Pour héberger les sites statiques, nous utilisons le service S3 d'AWS. Les buckets se nomment `staging.project.ca` et `project.ca`, respectivement pour les environnements de staging et de production.
 
 [![Buckets S3](https://i.imgur.com/ajiIjEH.png)](https://i.imgur.com/ajiIjEH.png)
 
@@ -36,15 +36,15 @@ Voici le contenu de la stratégie de compartiment pour le bucket du frontend de 
             "Principal": "*",
             "Action": "s3:GetObject",
             "Resource": [
-                "arn:aws:s3:::staging.ugram.ca",
-                "arn:aws:s3:::staging.ugram.ca/*"
+                "arn:aws:s3:::staging.project.ca",
+                "arn:aws:s3:::staging.project.ca/*"
             ]
         }
     ]
 }
 ```
 
-Aussi, il faut accepter des requêtes CORS des domaines ne se retrouvant pas sur "ugram.ca". Ces domaines sont "https://fonts.googleapis.com" et "https://sentry.io".
+Aussi, il faut accepter des requêtes CORS des domaines ne se retrouvant pas sur `project.ca`. Ces domaines sont `https://fonts.googleapis.com` et `https://sentry.io`.
 
 [![Configuration de CORS de bucket S3](https://i.imgur.com/oBwJ7XJ.png)](https://i.imgur.com/oBwJ7XJ.png)
 
@@ -111,7 +111,7 @@ Toutes ces variables sont disponibles au public. Il est important de ne jamais d
 
 L'application de frontend est déployée automatiquement après un CI valide sur les branches déployée. L'environnement de staging est déployé quand on push sur `develop` et celui de production quand on push sur `main`.
 
-Voici le [workflow de CD de staging](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/blob/develop/.github/workflows/frontend-cd-staging.yml).
+Voici le [workflow de CD de staging (lien supprimé)]().
 
 ### Clés secrètes sur GitHub
 

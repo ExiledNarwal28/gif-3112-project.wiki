@@ -6,7 +6,7 @@ La base de données locale est un simple conteneur Docker sur lequel roule un ba
 
 Pour ce qui est de l'environnement staging et production, [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) est utilisé.
 
-Le nom de la base de données est `ugram-database`. Chaque compte MongoDB Atlas (un pour staging et un pour production) possède un cluster. Ceci permet de ne rien nous coûter, puisqu'un seul cluster gratuit est disponible par compte.
+Le nom de la base de données est `database` (nom originel supprimé). Chaque compte MongoDB Atlas (un pour staging et un pour production) possède un cluster. Ceci permet de ne rien nous coûter, puisqu'un seul cluster gratuit est disponible par compte.
 
 [![Cluster MongoDB Atlas](https://i.imgur.com/7tpSApf.png)](https://i.imgur.com/7tpSApf.png)
 

@@ -1,6 +1,6 @@
 ## S3 (images)
 
-Pour héberger nos images, nous utilisons le service S3 d'AWS. Les buckets se nomment `ugram-images-staging` et `ugram-images-production`, respectivement pour les environnements de staging et de production.
+Pour héberger nos images, nous utilisons le service S3 d'AWS. Les buckets se nomment `images-staging` et `images-production` (noms originaux supprimés), respectivement pour les environnements de staging et de production.
 
 [![Buckets S3](https://i.imgur.com/3cLJYD3.png)](https://i.imgur.com/3cLJYD3.png)
 
@@ -19,7 +19,7 @@ Voici le contenu de la stratégie de compartiment pour le bucket d'images de sta
             "Effect": "Allow",
             "Principal": "*",
             "Action": "s3:GetObject",
-            "Resource": "arn:aws:s3:::ugram-images-staging/*"
+            "Resource": "arn:aws:s3:::images-staging/*"
         }
     ]
 }
@@ -42,7 +42,7 @@ Ensuite, il faut créer un utilisateur IAM et le mettre dans ce groupe. Nous aur
 
 ## Elastic Beanstalk
 
-L'application du backend est déployé dans Elastic Beanstalk sur AWS avec NodeJS. L'application a `ugram-backend` comme nom. Les environnements sont `ugram-backend-staging-2` et `ugram-backend-production-2` (les environnements sans `-2` sont de vieilles versions non-fonctionnelles du backend).
+L'application du backend est déployé dans Elastic Beanstalk sur AWS avec NodeJS. L'application a `backend` comme nom. Les environnements sont `backend-staging-2` et `backend-production-2` (les environnements sans `-2` sont de vieilles versions non-fonctionnelles du backend).
 
 Une instance de taille `t2.micro` est suffisante pour le backend. Cette taille d'instance est gratuite sur AWS. Les instances peuvent être gérée dans le service EC2 d'AWS.
 
@@ -56,7 +56,7 @@ Une instance de taille `t2.micro` est suffisante pour le backend. Cette taille d
 
 Le backend a besoin de variables d'environnement afin de communiquer aux autres services utilisés.
 
-Les variables d'environnements sont accessibles lorsqu'un environnement (comme `ugram-backend-staging`) est sélectionné dans Elastic Beanstalk. Par la suite, il faut se rendre à "Configuration" puis à "Logiciel". Les variables d'environnement sont listées à la fin de cette page.
+Les variables d'environnements sont accessibles lorsqu'un environnement (comme `backend-staging`) est sélectionné dans Elastic Beanstalk. Par la suite, il faut se rendre à "Configuration" puis à "Logiciel". Les variables d'environnement sont listées à la fin de cette page.
 
 ### Environnement
 
@@ -68,7 +68,7 @@ Il est important de définir staging et production comme des environnements de p
 
 Pour écrire les logs dans CloudWatch, il faut définir le nom de l'application : 
 
-- `APP_NAME`: `ugram-backend-staging-2` ou `ugram-backend-production-2`
+- `APP_NAME`: `backend-staging-2` ou `backend-production-2`
 
 ### Base de données
 
@@ -87,7 +87,7 @@ Afin de communiquer aux buckets S3 d'images de staging et de production, il faut
 - `AWS_ACCESS_KEY`
 - `AWS_SECRET_KEY`
 - `AWS_REGION`: `ca-central-1`
-- `AWS_IMAGE_BUCKET`: `ugram-images-staging` ou `ugram-images-production`
+- `AWS_IMAGE_BUCKET`: `images-staging` ou `images-production`
 - `AWS_IMAGE_BASE_URL`: l'URL vers la base du bucket d'image, afin d'enregistrer l'URL vers l'image dans la base de données
 
 Notez que l'environnement local utilise le bucket S3 d'images de staging. Il faut donc aussi définir ces variables dans `backend/.env` pour utiliser l'application localement.
@@ -112,7 +112,7 @@ Les événements occurants dans l'instance du backend sont répertoriés dans de
 
 L'application de backend est déployée automatiquement après un CI valide sur les branches déployée. L'environnement de staging est déployé quand on push sur `develop` et celui de production quand on push sur `main`.
 
-Voici le [workflow de CD de staging](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/blob/develop/.github/workflows/backend-cd-staging.yml).
+Voici le [workflow de CD de staging (lien supprimé)]().
 
 ### Clés secrètes sur GitHub
 

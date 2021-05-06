@@ -1,4 +1,4 @@
-Les migrations standards, qui permettent de mettre à jour la base de données vers le format actuel des schémas, sont roulées automatiquement au déploiement des applications. À titre d'exemple, voici le [déploiement continue du backend de staging](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/blob/develop/.github/workflows/backend-cd-staging.yml).
+Les migrations standards, qui permettent de mettre à jour la base de données vers le format actuel des schémas, sont roulées automatiquement au déploiement des applications. À titre d'exemple, voici le [déploiement continue du backend de staging (lien supprimé)]().
 
 ## Environnement local
 
@@ -6,7 +6,7 @@ Localement, il faut rouler nous-mêmes ces migrations.
 
 Nous utilisons [`migrate-mongoose-typescript`](https://www.npmjs.com/package/migrate-mongoose-typescript) qui est un fork de [`migrate-mongoose`](https://github.com/whyline/migrate-mongoose).
 
-Les migrations standards se trouvent dans [`backend/src/migrations`](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/tree/develop/backend/src/migrations). Leur configuration se trouve dans [`backend/migrate.json`](https://github.com/GLO3112-classrooms/ugram-h2021-team-03/tree/develop/backend/migrate.json).
+Les migrations standards se trouvent dans [`backend/src/migrations` (lien supprimé)](). Leur configuration se trouve dans [`backend/migrate.json` (lien supprimé)]().
 
 Avant tout, il est important de rouler la base de données locale : `docker-compose up database` (ou `docker-compose up`, pour lancer tous les services).
 

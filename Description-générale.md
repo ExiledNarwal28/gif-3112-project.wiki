@@ -1,14 +1,14 @@
-**Copié du [repo des profs](https://github.com/GLO3112/ugram/blob/master/README.md)**
+**Copié du [repo des profs (lien supprimé)]()**
 
-# ugram
+# Project
 
-ugram est le dépôt contenant toutes les ressources nécessaires à la réalisation du projet de session du cours Développment d'applications web avancé. Le projet est réalisé en équipe de 4 à 6 et comporte 3 livrables. Les étudiants auront à réaliser le frontend et le backend de l'application.
+Project (nom original supprimé) est le dépôt contenant toutes les ressources nécessaires à la réalisation du projet de session du cours Développment d'applications web avancé. Le projet est réalisé en équipe de 4 à 6 et comporte 3 livrables. Les étudiants auront à réaliser le frontend et le backend de l'application.
 
 Il est bien important de lire les pages suivantes:
 
 * [Énoncé](Énoncé)
 * [Remises](Remises)
-* [Grille de correction](https://docs.google.com/spreadsheets/d/1C52Qwlf5l4wu_2_SGlAbJ6PKlXMl4jJfihJuSchRRSM/edit?usp=sharing)
+* [Grille de correction (lien supprimé)]()
 
 ## Compte AWS
 

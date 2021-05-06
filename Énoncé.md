@@ -1,4 +1,4 @@
-**Copié du [repo des profs](https://github.com/GLO3112/ugram/blob/master/Enonce.md)**
+**Copié du [repo des profs (lien supprimé)]()**
 
 # Énoncé du projet de session
 
